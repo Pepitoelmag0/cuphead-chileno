@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Chispa contra el Desempleo</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<main>
+  <canvas id="juego" width="960" height="540" tabindex="0" aria-label="Juego Chispa contra el Desempleo"></canvas>
+  <div id="tactil">
+    <div class="grupo">
+      <button data-k="left">◀</button><button data-k="up">▲</button><button data-k="down">▼</button><button data-k="right">▶</button>
+    </div>
+    <div class="grupo">
+      <button data-k="pause">II</button><button data-k="super">SÚPER</button><button data-k="dash">DASH</button><button data-k="shoot">TIRO</button><button data-k="jump">SALTO / Z</button>
+    </div>
+  </div>
+  <p class="ayuda">Mover: flechas o WASD · Entrar / Saltar: Z o Espacio · Disparar: X o J · Dash o correr: C o Shift · Súper: V o K · Pausa: P · Sonido: M</p>
+</main>
+<script src="cancion.js"></script>
+<script src="juego.js"></script>
+<script src="jefes.js"></script>
+<script src="mundo.js"></script>
+</body>
+</html>

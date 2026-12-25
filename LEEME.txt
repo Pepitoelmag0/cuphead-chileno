@@ -1,0 +1,26 @@
+CHISPA CONTRA EL DESEMPLEO
+Para jugar: abre index.html con cualquier navegador (no necesita internet).
+
+En el mapa: camina con flechas o WASD, entra a los lugares con Z, corre con Shift, P vuelve al menú.
+Jefes: 4° Medio, PAES, Universidad, Oficina de Empleo, La Obra y Turno Doble (se abre al vencer a los otros 5).
+Bonus: McDonald's (arma pedidos) y Santa Isabel (atrapa productos).
+Hay 6 monedas secretas. Cada 3 monedas dan +1 de vida (máximo +3).
+
+Controles
+  Mover: flechas o A D        Apuntar arriba: flecha arriba o W
+  Saltar: Espacio o Z         Disparar: X o J (mantener)
+  Dash: C o Shift             Súper: V o K (con las 5 cartas llenas)
+  Parry: saltar otra vez en el aire sobre algo ROSADO
+  Pausa: P                    Sonido: M
+
+Código (carpeta src)
+  index.html  estructura y botones táctiles
+  estilo.css  apariencia
+  juego.js    motor: controles, peleas, dibujos y música
+  jefes.js    4° Medio, PAES y Universidad
+  mundo.js    mapa, monedas, trabajos bonus y progreso
+  cancion.mp3 tu canción (suena en jefes y bonus). Para cambiarla,
+              reemplaza este archivo y ejecuta: python3 construir.py
+  construir.py  une todo en el index.html único (python3 construir.py)
+
+La vida de los jefes se cambia en la función cargarNivel de juego.js.
